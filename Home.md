@@ -43,7 +43,29 @@ Testadores permitem ao JMeter entregar tipos explícitos de solicitações ao se
 * SOAP/XML Request
 * RPC Requests
 
-### 1) Controladores Lógicos
+### 2) Controladores Lógicos
 
+Controladores Lógicos decidem a ordem de processamento dos Testadores em uma Thread. Possuem um mecanismo para controlar o fluxo das Threads. Controladores Lógicos facilitam a personalização da lógica que o JMeter usa para resolver quando enviar solicitações. Controladores Lógicos podem alterar a ordem dos pedidos provenientes de seus elementos filhos.
 
+##Temporizadores
 
+Para executar o teste de carga / stress em aplicações web, se usam threads, controladores e testadores, em seguida, o JMeter só vai enviar a aplicação muitos requests. Este não é o ambiente real ou característico do tráfego. O JMeter envia um pedido sem pausas entre cada teste. Este não é exatamente o que acontece. Podemos adicionar um elemento temporizador que permite definir um período de espera entre cada request.
+
+Assim, para simular o tráfego real ou criar extrema carga / estresse, de forma ordenada, o JMeter oferece elementos temporizadores.
+
+##Ouvintes (Listeners)
+
+Ouvintes facilitam na visualização dos resultados dos Testes na forma de tabelas, gráficos, árvores ou de texto simples em alguns arquivos de log. Ouvintes oferecem um meio de recolher, guardar e exibir os resultados de um plano de teste e armazenar resultados em formato XML, ou uma mais eficiente (mas menos detalhado) em CSV. Sua saídas também podem ser visualizadas diretamente no console JMeter.
+
+Ouvintes de JMeter fornecer muitas coisas,
+
+* Resultados em Gráfico
+* Resultados em declaração
+* Gravador de Dados simples
+* Gráfico agregado
+* Relatório Resumido
+* Guardar configuração resultado da amostra
+* Gráfico resultados completos
+* Ver Resultados em Árvore
+* Relatório agregado
+* Exibir resultados em Tabela
