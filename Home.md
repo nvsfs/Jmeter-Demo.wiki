@@ -69,3 +69,5 @@ Ouvintes de JMeter fornecer muitas coisas,
 * Ver Resultados em Árvore
 * Relatório agregado
 * Exibir resultados em Tabela
+
+Existem diversas outras funcionalidades na ferramenta.
