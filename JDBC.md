@@ -1,5 +1,10 @@
 Neste exemplo queremos demonstrar o teste de performance utilizando um banco de dados.
 
+o Banco usado foi encontrado no seguinte endereço:
+[https://chinookdatabase.codeplex.com/releases/view/55681](https://chinookdatabase.codeplex.com/releases/view/55681)
+
+Usando o MySQL. O script também pode ser encontrado nesse repositório.
+
 A árvore de componentes do exemplo do JDBC ficou dessa maneira:
 ![](http://i.imgur.com/5VghANz.png)
 
