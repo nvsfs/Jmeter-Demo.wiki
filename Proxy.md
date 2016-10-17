@@ -7,7 +7,7 @@ A primeira coisa que devemos adicionar na nossa área de trabalho é um “Eleme
 lá definiremos:
 * porta do nosso servidor: 8080
 * nosso grupo de usuários
-* padrões de URL a serem excluídos: .*\css, .*\ico, .*\json, .*\png, .*\js
+* padrões de URL a serem excluídos: .* \css, .* \ico, .* \json, .* \png, .* \js
 
 E com isso podemos iniciar nosso proxy.
 
